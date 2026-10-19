@@ -13,6 +13,7 @@ Note that Vibrant Visuals add-ons will not be in this library. Find them in the 
 - Bicycling Pack
 - A Minecraft Movie Squared Abong Pack (Supports Vibrant Visuals!) [I may or may not add it]
 - Chiikawa The Movie: The Secret of the Mermaid Island Add-on
+- Abong Raspberry Pi Add-on
 - Singapore National Day Party Supplies Add-on
 
 ## Enjoyed my add-ons?
