@@ -7,13 +7,10 @@ By the way please do not download the repository via git cloning. Download it vi
 
 Also, unlike Marketplace packs, instructions for each pack is not in-game. See the Hello.md in each folder for instructions.
 
-Note that Vibrant Visuals add-ons will not be in this library. Find them in the upcoming Minecraft Creator Platform!
-
 ## Coming soon
 - Bicycling Pack
 - A Minecraft Movie Squared Abong Pack (Supports Vibrant Visuals!) [I may or may not add it]
 - Chiikawa The Movie: The Secret of the Mermaid Island Add-on
-- Abong Raspberry Pi Add-on
 - Singapore National Day Party Supplies Add-on
 
 ## Enjoyed my add-ons?
