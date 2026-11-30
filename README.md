@@ -12,6 +12,7 @@ Also, unlike Marketplace packs, instructions for each pack is not in-game. See t
 - A Minecraft Movie Squared Abong Pack (Supports Vibrant Visuals!) [I may or may not add it]
 - Chiikawa The Movie: The Secret of the Mermaid Island Add-on
 - Singapore National Day Party Supplies Add-on
+- The Angry Birds Movie 3 Add-on
 
 ## Enjoyed my add-ons?
 Leave your thinking about my mods in the link! ;)
