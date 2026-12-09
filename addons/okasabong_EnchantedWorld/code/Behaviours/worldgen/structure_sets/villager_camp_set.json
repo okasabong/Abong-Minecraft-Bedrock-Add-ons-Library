@@ -1,0 +1,21 @@
+{
+  "format_version": "1.21.92",
+  "minecraft:structure_set": {
+    "description": {
+      "identifier": "okasabong:villager_camp_structure"
+    },
+    "placement": {
+      "type": "minecraft:random_spread",
+      "salt": 1242138903,
+      "separation": 12,
+      "spacing": 80,
+      "spread_type": "linear"
+    },
+    "structures": [
+      {
+        "structure": "okasabong:villager_camp_structure",
+        "weight": 1
+      }
+    ]
+  }
+}
